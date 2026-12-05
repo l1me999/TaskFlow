@@ -40,5 +40,4 @@ $env:JAVA_HOME = "C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot"
 
 ## Документация
 
-- `AGENTS.md` — правила проекта, команды, границы.
 - `docs/architecture.md` — модули, модель данных, план синхронизации.
